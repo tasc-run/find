@@ -4,7 +4,7 @@
 
 An open, experimental protocol for finding lost devices over LoRa. A community relay can forward an encrypted report without reading its coordinates. Build and test a relay without Tasc OS, a Tasc device or an account.
 
-[Try the relay](https://find.tasc.run/#relay) · [Documentation](docs/index.md) · [Packet format](docs/find-network.md) · [Roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md) · [Discussions](https://github.com/orgs/tasc-run/discussions)
+[Try the relay](https://find.tasc.run/#relay) · [Documentation](docs/index.md) · [Packet format](docs/find-network.md) · [Roadmap](https://github.com/tasc-run/specs/blob/main/docs/roadmap.md) · [Discussions](https://github.com/orgs/tasc-run/discussions) · [Contributors](CONTRIBUTORS.md)
 
 ## Project status
 
